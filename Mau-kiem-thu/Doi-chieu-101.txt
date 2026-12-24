@@ -1,0 +1,52 @@
+SMART MATH   |   PHIẾU ĐỐI CHIẾU ĐỀ 101
+Đây là dữ liệu thử đầu vào. Chưa có tệp nào được chuyển sang MathType.
+DOCX có bảng đáp án, Equation của Word ở câu 17 và công thức ảnh ở câu 18.
+PDF chữ có phân số xếp dọc và dấu căn. Bản scan chỉ chứa ảnh toàn trang.
+Bản scan tự tạo rõ nét để thử cơ bản, không đại diện cho mọi ảnh chụp thực tế.
+
+Mỗi cặp ngoặc vuông dưới đây đánh dấu một đối tượng MathType dự kiến.
+Dấu ngoặc chỉ để đối chiếu. Không in các ngoặc hay khung vào đề.
+Các dấu ^, / và mã LaTeX mô tả cấu trúc toán học cần dàn lại.
+Không giải bài hoặc tự sửa đề.
+
+Câu [12]. Cho [y = x^2 - 3x + 2]. Tính [y] khi [x = 2].    [A]. [0]    [B]. [1]    [C]. [2]    [D]. [3]
+→ 12 đối tượng dự kiến.
+
+Câu [13]. Lớp có [35] học sinh. Có [20%] số học sinh tham gia câu lạc bộ Toán. Hỏi có bao nhiêu học sinh tham gia?
+→ 3 đối tượng dự kiến.
+
+Câu [14]. Cho tam giác [ABC] vuông tại [A], có [AB = 3 cm], [AC = 4 cm]. Tính độ dài [BC] và số đo góc [ABC].
+→ 7 đối tượng dự kiến.
+
+Câu [15]. Đọc đại lượng [15 cm²] và viết số [−3,25] dưới dạng phân số.
+→ 3 đối tượng dự kiến.
+
+Câu [16]. Tính giá trị của [\frac{x+1}{x-2}] tại [x = 3].
+→ 3 đối tượng dự kiến.
+
+Câu [17]. Chép lại phân số [3/5] rồi viết dưới dạng số thập phân.
+→ 2 đối tượng dự kiến.
+
+Câu [18]. Chép lại công thức trong hình sau. [√(x+1)]
+→ 2 đối tượng dự kiến.
+
+Câu [19]. Trong dòng “1/2x” và “x2”, hãy đánh dấu chỗ cần xác nhận.
+→ 1 đối tượng dự kiến.
+
+Tổng dự kiến cho mỗi bản là 33 đối tượng nếu giữ nguyên cả hai cụm mơ hồ của câu 19.
+Không đổi mã đề 101, năm học 2025–2026, thời gian 90 phút, (2,0 điểm), Trang 1/1.
+
+Điểm cần đối chiếu
+12   Số câu có khung riêng. Từng nhãn A–D và từng số là một đối tượng độc lập.
+     Phải giữ các ô và thứ tự đáp án. x^2 là x bình phương. Không tách biểu thức.
+13   Giữ nguyên khoảng cách giữa số và chữ. Dấu % đi cùng số.
+14   ABC trong “tam giác ABC” khác với ba nhãn đáp án. Giữ từ “góc” ở ngoài.
+15   ² là số mũ của cm. Giữ dấu âm và dấu phẩy thập phân.
+16   Tử x+1 và mẫu x−2 cùng một khung. Không để mã LaTeX thô ở đầu ra.
+17   Tử 3 nằm trên mẫu 5. Đổi công thức Word thành đối tượng MathType.
+18   Phần dưới dấu căn gồm cả x + 1. Không để trùng ảnh và công thức mới.
+19   Cảnh báo 1/2x và x2, chờ duyệt. Mặc định trong phép thử là giữ nguyên hai cụm.
+
+Sau khi chuyển cần thử nhấp đúp, sửa, lưu và mở lại trên từng tổ hợp Word/MathType.
+Đưa bản đã chuyển qua lần hai để kiểm tra không nhân đôi đối tượng.
+Bộ này chưa có đối tượng MathType thật tạo sẵn. Cần kiểm thử riêng trên máy có MathType.

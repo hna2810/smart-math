@@ -1,0 +1,35 @@
+* { font-family: 'Segoe UI'; font-size: 14px; color:#162e47; }
+QMainWindow, QDialog {background:#f3f6f9}
+QWidget#panel {background:white;border:1px solid #d8e2e9;border-radius:12px;}
+QWidget#rail {background:#102e44;border:none;}
+QLabel#brand {color:white;font-size:23px;font-weight:700;}
+QLabel#big {font-size:25px;font-weight:650;color:#132f46;}
+QLabel#md {font-size:16px;font-weight:650;}
+QLabel#dim {color:#52697b;font-size:13px;}
+QLabel#cap {color:#9ebacc; font-weight:600;font-size:12px;letter-spacing:1px;}
+QLabel#mint {background:#e3f5ef; color:#076854; font-size:13px;font-weight:600;padding:5px 10px;border-radius:10px;}
+QLabel#note {color:#895017;background:#fff3da;padding:9px;border-radius:6px;font-size:13px;}
+QPushButton {font-weight:600; border-radius:7px; padding:8px 13px; border:1px solid #cad9e2; background:white;}
+QPushButton:hover {background:#edf6f8;}
+QPushButton#go {background:#007967;color:white;border:1px solid #007967;}
+QPushButton#go:hover {background:#006556;}
+QPushButton#side {color:#effafa;background:#1b455d;border:1px solid #31576b;}
+QPushButton#side:hover {background:#245777;}
+QPushButton:disabled,QPushButton#go:disabled,QPushButton#side:disabled {background:#dbe3e9;color:#7a909f;border:1px solid #dbe3e9;}
+QPushButton:pressed {padding-top:10px;padding-bottom:6px}
+QPushButton:focus,QLineEdit:focus,QComboBox:focus,QPlainTextEdit:focus {border:1px solid #00a68d}
+QListWidget{background:transparent;border:none;outline:none;}
+QListWidget::item{color:#deebef;padding:11px 5px;border-radius:6px;}
+QListWidget::item:selected{background:#20566a;color:#fff;}
+QListWidget::item:hover{background:#21465b;}
+QComboBox,QLineEdit,QPlainTextEdit,QSpinBox {padding:7px; background:white;border:1px solid #cbd7df;border-radius:6px;selection-background-color:#007967;}
+QComboBox QAbstractItemView {color:#142a42;background:white;selection-background-color:#d6f3ec;selection-color:#12372e;}
+QTableWidget {background:white;outline:0;border:none;gridline-color:#edf0f3;selection-background-color:#dcf3ed;selection-color:#114638;}
+QTableWidget::item { border-bottom:1px solid #edf0f3;padding:4px;}
+QHeaderView::section {background:#edf3f7; border:none;text-align:left;padding:8px;font-size:13px;color:#50687b;font-weight:600;}
+QScrollArea {border:none;}
+QProgressBar {border:none;background:#dde6e9;max-height:4px;}
+QProgressBar::chunk{background:#00a386;}
+QSplitter::handle {background:transparent;}
+QCheckBox {spacing:7px;}
+QToolTip {background:#fff;color:#102e44;padding:4px;}

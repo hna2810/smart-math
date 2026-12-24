@@ -1,0 +1,41 @@
+# Locally restored binaries and offline data
+/app/runtime/
+/app/office/
+/app/ocr/
+/dev/*
+!/dev/requirements.txt
+/*.zip
+/*.exe
+/*.dll
+
+# Test output and machine-specific state
+/tests/*
+!/tests/*.py
+/Ket-qua-mau/*
+!/Ket-qua-mau/De-101 - SmartMath.docx
+!/Ket-qua-mau/De-101 - SmartMath.pdf
+!/Ket-qua-mau/De-101 - SmartMath.txt
+!/Ket-qua-mau/De-101-chu - SmartMath.docx
+!/Ket-qua-mau/De-101-chu - SmartMath.pdf
+!/Ket-qua-mau/De-101-chu - SmartMath.txt
+!/Ket-qua-mau/De-101-scan - SmartMath.docx
+!/Ket-qua-mau/De-101-scan - SmartMath.pdf
+!/Ket-qua-mau/De-101-scan - SmartMath.txt
+/Mau-kiem-thu/*
+!/Mau-kiem-thu/De-101.docx
+!/Mau-kiem-thu/De-101-chu.pdf
+!/Mau-kiem-thu/De-101-scan.pdf
+!/Mau-kiem-thu/De-101.html
+!/Mau-kiem-thu/Doi-chieu-101.txt
+Kết quả/
+~$*
+*.log
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.venv/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

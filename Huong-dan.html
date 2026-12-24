@@ -1,0 +1,41 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hướng dẫn Smart Math 0.9</title>
+<style>
+body{background:#f1f5f8;color:#183549;font:16px/1.58 'Segoe UI',sans-serif;margin:0}
+main{max-width:830px;margin:38px auto;background:white;border-radius:12px;padding:32px 6%;box-shadow:0 8px 35px #16304412}
+h1{margin:0;font-size:34px}h2{margin-top:26px;color:#085e56;font-size:22px}small{color:#066958;font-weight:600;letter-spacing:1px}
+a{color:#066958;font-weight:600}li{padding-bottom:6px}td,th{border-bottom:1px solid #d9e4e6;padding:9px 12px;text-align:left;vertical-align:top}
+th{background:#153348;color:white}table{width:100%;border-collapse:collapse}code{background:#f0f5f9;border-radius:4px;padding:2px 4px;color:#153348}aside{background:#fef3da;padding:14px 18px;border-left:4px solid #de9a24}
+@media print{body{background:white}main{margin:0;padding:0;box-shadow:none}h2{break-after:avoid}tr,aside{break-inside:avoid}}
+</style><main>
+<small>SMART MATH &nbsp; / &nbsp; BẢN THỬ 0.9 &nbsp; / &nbsp; WINDOWS X64</small>
+<h1>Chuyển đề Toán trên máy tính</h1>
+<p>Mở <b>SmartMath.exe</b> ngay trong thư mục đã giải nén. Giữ nguyên thư mục <code>app</code> đi kèm. Ứng dụng không cần cài Python, Word hoặc MathType để phân tích và xuất đề. Bạn có thể dùng PDF để xem kết quả trên máy hiện tại.</p>
+<aside><b>Chỉnh sửa trong MathType</b> cần có Word Desktop và MathType Desktop phù hợp. Bản thử tạo trực tiếp đối tượng OLE <code>Equation.DSMT4</code> kèm dữ liệu MTEF 5 và bản xem trước. Đã kiểm tra cấu trúc và nội dung của đề mẫu. Còn phải kiểm chứng thao tác mở và lưu bằng MathType thật.</aside>
+<h2>Thử trong vài bước</h2>
+<ol>
+<li>Chọn <b>Thử đề mẫu</b> để nạp đề 101. Hoặc kéo thả DOCX, DOC, PDF hay thêm cả thư mục. Phần mềm đọc các tệp ngay trong thư mục đã chọn.</li>
+<li>Đổi bộ lọc <b>Tất cả</b> sang <b>Cần duyệt</b>. Nhấp vào từng dòng. Bên phải hiện đoạn gốc, mã TeX đề xuất và phần xem trước.</li>
+<li>Trong ảnh ở câu 18 của đề mẫu, số 1 có thể bị nhận nhầm thành chữ I. Nhập <code>\sqrt{x+1}</code> rồi bấm <b>Áp dụng</b>. Ở hai dòng <code>1/2x</code> và <code>x2</code>, chọn <b>Giữ nguyên</b>. Bây giờ đề mẫu có 33 đối tượng sẽ chuyển. Nếu chọn <b>Giữ mục chưa rõ</b> trước khi duyệt ảnh thì ảnh vẫn là ảnh.</li>
+<li>Chọn <b>Word + PDF</b>, <b>Chỉ Word</b> hoặc <b>Chỉ PDF</b>. Chế độ <b>Giữ bố cục</b> giữ định dạng của đoạn Word gốc và ưu tiên cỡ chữ đặt trực tiếp. <b>Chuẩn hóa</b> đặt A4, Times New Roman và màu đen trong phần thân. Nút <b>Mẫu</b> lưu các cấu hình cỡ chữ, chế độ và định dạng xuất riêng.</li>
+<li>Bấm <b>Xuất tệp</b>. Khi nhiều đề cùng mở, có thể xuất từng tệp đã duyệt hoặc xuất tất cả. Chờ thanh tiến trình kết thúc, sau đó bấm <b>Mở kết quả</b>. Mặc định mỗi đề lưu ở thư mục <b>Kết quả</b> bên cạnh tệp đầu vào. Nếu trùng tên, ứng dụng thêm số vào tên mới.</li>
+</ol>
+<p><a href="Ket-qua-mau/De-101%20-%20SmartMath.pdf">Xem PDF đã xử lý</a> &nbsp; · &nbsp; <a href="Ket-qua-mau/De-101%20-%20SmartMath.docx">Mở tệp Word mẫu</a> &nbsp; · &nbsp; <a href="Mau-kiem-thu/Doi-chieu-101.txt">Đối chiếu đề gốc</a></p>
+<h2>Đối chiếu PDF và bản scan</h2>
+<p>Nhấn <b>Đối chiếu PDF</b>. Đọc ảnh bên trái, sửa phần chữ bên phải rồi xem lần lượt từng trang. Kiểm tra dấu âm, đơn vị, tiếng Việt, độ dài dấu căn, thứ tự đáp án và phân số. Với biểu thức khó, khoanh vùng trên bản gốc, chọn chữ cần thay ở phía phải, bấm <b>Đọc công thức</b> và kiểm tra lại mã TeX. Để giữ một hình vẽ, đặt con trỏ ở chỗ muốn chèn, khoanh vùng rồi bấm <b>Chèn hình vào đề</b>. Giữ dòng đánh dấu hình riêng biệt.</p>
+<p>Nhấn <b>Duyệt văn bản</b> trước khi duyệt từng công thức. Thay đổi chữ ở bước này sẽ tạo lại danh sách. Bản dựng PDF dùng thứ tự dòng đã duyệt. Cột, vùng đồ họa và ngắt trang có thể khác bản gốc. Không phải hình nào cũng được giữ tự động.</p>
+<h2>Sửa công thức trong ô TeX</h2>
+<table><tr><th>Dạng</th><th>Ví dụ nhập trong ô công thức</th></tr>
+<tr><td>Lũy thừa, chỉ số</td><td><code>x^{2}+y_{1}=0</code></td></tr>
+<tr><td>Phân số và căn</td><td><code>\frac{x+1}{x-2}</code> &nbsp; <code>\sqrt{x+1}</code></td></tr>
+<tr><td>Đại lượng, nhãn</td><td><code>15\,\mathrm{cm}^{2}</code> &nbsp; <code>\mathrm{A}</code></td></tr>
+<tr><td>Hệ phương trình</td><td><code>\begin{cases}x+y=3\\x-y=1\end{cases}</code></td></tr>
+<tr><td>Góc, vectơ</td><td><code>\widehat{ABC}</code> &nbsp; <code>\overrightarrow{AB}</code></td></tr></table>
+<p>Bấm <b>Áp dụng</b> để ghi nhận thay đổi trước khi chọn dòng khác. Nếu một công thức quá phức tạp, chọn <b>Giữ nguyên</b>. Đề chưa xuất và quyết định đang duyệt không được lưu khi thoát. Mỗi tệp xuất có một nhật ký TXT chứa nội dung toán đã xử lý, giữ nhật ký trong cùng phạm vi bảo mật với đề.</p>
+<h2>Thử trên máy có Word</h2>
+<p>Đầu tiên mở DOCX trong Word và nhấp đúp một số, phân số rồi căn thức. Kiểm tra cửa sổ MathType có đúng nội dung. Sửa một giá trị, đóng cửa sổ MathType, lưu Word và mở lại. Thử trên từng tổ hợp Word và MathType. Nút <b>Kiểm tra hệ thống</b> chỉ kiểm tra đăng ký thành phần và đọc lại đối tượng tạm.</p>
+<p><b>Tab Word là tùy chọn.</b> Trên máy có Word 64-bit, đóng Word rồi mở <code>TabWord.exe</code> và chọn Yes để đăng ký cho tài khoản hiện tại. Chọn No để gỡ. Trên tab Smart Math, <b>Toàn bộ đề</b> xử lý tệp DOC hoặc DOCX đã lưu trên máy. Với một đoạn ngoài bảng, dùng <b>1. Chuyển vùng chọn</b>, xuất một bản Word rồi quay lại Word bấm <b>2. Chèn kết quả</b> và xác nhận. Các bản sao vùng chọn lưu trong thư mục Documents/SmartMathWord-… của tài khoản. Đừng đổi vị trí thư mục ứng dụng khi đang đăng ký tab. Tính năng này chưa thử với Word thật.</p>
+<h2>Giới hạn bản thử</h2>
+<p>Chương trình ưu tiên chữ thường, bảng và công thức trong thân tệp DOCX. Trường đánh số tự động, đầu trang, chân trang, công thức cũ đã nhúng, hình nổi và các cấu trúc Equation phức tạp có thể được giữ nguyên. Việc chuyển DOC qua Writer có thể làm thay đổi các đối tượng cũ. Mã đề, năm học, thời gian, điểm và số trang được lọc theo ngữ cảnh. Duyệt lại trước khi dùng làm đề thi.</p>
+<p>Ứng dụng không gọi dịch vụ AI trực tuyến. Mô hình và bộ xuất PDF nằm trong thư mục app. Chỉ sử dụng tài liệu từ nguồn tin cậy. Nhật ký kỹ thuật, nếu có lỗi, nằm trong <code>%LOCALAPPDATA%\SmartMath\nhatky.log</code>.</p>
+<p><a href="Ke-hoach-SmartMath.html">Đặc tả và phiếu kiểm thử</a> &nbsp; · &nbsp; <a href="Thanh-phan.txt">Thành phần và nguồn tham khảo</a></p></main></html>

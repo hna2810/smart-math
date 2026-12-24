@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Math • Đặc tả &amp; kế hoạch kiểm thử</title>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}html{background:#e7edf2;color:#152c42;font:15px/1.46 'Segoe UI',Arial,sans-serif}
+body{margin:0}main{max-width:210mm;margin:auto}section{background:white;margin:18px auto;padding:14mm 16mm 12mm;position:relative;min-height:297mm;box-shadow:0 5px 20px #0a224915;page-break-after:always}
+section:last-child{page-break-after:auto}header,footer{display:flex;align-items:center;justify-content:space-between;color:#52697e;font-size:12px;letter-spacing:1.1px;font-weight:600}
+header{border-top:4px solid #14385a;padding-top:9px;margin-bottom:25px;text-transform:uppercase}header b{color:#007267}
+footer{position:absolute;bottom:11mm;left:16mm;right:16mm;border-top:1px solid #c7d3df;padding-top:8px;letter-spacing:.4px}
+h1,h2,h3,p,ul,ol{margin:0}h1{font-size:32px;line-height:1.16;letter-spacing:-.6px;margin:0 0 12px;color:#103252}
+h2{font-size:18px;line-height:1.3;margin:21px 0 9px;color:#0b615c}h3{font-size:16px;margin:0 0 3px}p{margin-bottom:8px}
+.lead{font-size:17px;color:#354f67}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.39}
+td,th{padding:8px 10px;text-align:left;vertical-align:top;border-bottom:1px solid #dce4ed}th{background:#193e60;color:white}
+tr:nth-child(odd) td{background:#f3f7fb}td:first-child{font-weight:600;width:27%}ul,ol{padding-left:21px}li{margin:6px 0}
+.note,.demo{border-left:4px solid #087f74;padding:12px 15px;background:#ebf7f4;margin:14px 0}
+.demo{background:#f2f6fb;border-color:#2e5a83}.demo p:last-child,.note p:last-child{margin-bottom:0}
+.sample{font:18px/1.85 'Times New Roman',serif}.sample span{border:1px solid #008372;background:white;padding:1px 4px;color:#005449;display:inline-block;line-height:1.28}
+.columns{display:grid;grid-template-columns:1fr 1fr;gap:16px}.muted,.refs{font-size:13px;color:#45607a}.refs{margin-top:14px}
+a{color:#075e7c;text-decoration:underline}input{width:15px;height:15px;vertical-align:middle;accent-color:#007568}code{font:14px Consolas,monospace}
+.check td:first-child{width:10%}.check td:nth-child(2){width:33%;font-weight:600}.check td{padding:6px 8px;font-size:13.5px}.mini{font-size:13px}
+@media print{html{background:white;-webkit-print-color-adjust:exact;print-color-adjust:exact}section{margin:0;box-shadow:none}}
+@media screen and (max-width:720px){section{padding:18px;min-height:0}footer{position:static;margin-top:20px}.columns{grid-template-columns:1fr}th,td{padding:6px}h1{font-size:26px}header,footer{font-size:10px}}
+</style>
+<main>
+<section>
+<header><b>Smart Math &nbsp; / &nbsp; Windows</b><span>Đặc tả dự án &nbsp; • &nbsp; 24.12.2026</span></header>
+<h1>Chuẩn hóa đề Toán bằng MathType</h1>
+<p class="lead">Người biên soạn mở tệp Word, chọn một số hoặc công thức, nhấp đúp để sửa trong MathType rồi lưu lại. Bản PDF dùng để xem và in.</p>
+<div class="demo"><h3>Một câu trắc nghiệm sau khi chuyển</h3>
+<p class="sample">Câu <span>12</span>. Cho <span><i>y</i> = <i>x</i>² − 3<i>x</i> + 2</span>. Tính <span><i>y</i></span> khi <span><i>x</i> = 2</span>.<br>
+<span>A</span>. <span>0</span> &emsp; <span>B</span>. <span>1</span> &emsp; <span>C</span>. <span>2</span> &emsp; <span>D</span>. <span>3</span></p>
+<p class="muted">Mỗi khung minh họa một đối tượng MathType riêng. Câu này có 12 đối tượng. Viền minh họa sẽ không xuất hiện trên bản in của đề.</p></div>
+<h2>Phạm vi đã chọn</h2>
+<table>
+<tr><th>Hạng mục</th><th>Yêu cầu</th></tr>
+<tr><td>Người dùng</td><td>Giáo viên Toán từ tiểu học đến THPT. Dùng cá nhân trước, cân nhắc thương mại hóa sau.</td></tr>
+<tr><td>Hai cách sử dụng</td><td>Ứng dụng Windows .exe xử lý nhiều tệp và tab trong Word cho vùng chọn hoặc toàn bộ đề. Hai giao diện dùng chung quy tắc.</td></tr>
+<tr><td>Word</td><td>DOC, DOCX có văn bản thường, Equation của Word, MathType xen kẽ, công thức dưới dạng ảnh và LaTeX.</td></tr>
+<tr><td>PDF</td><td>PDF có lớp chữ và PDF scan. Nhận diện tại máy, dựng lại thứ tự câu, đáp án, bảng và hình. Ảnh chụp rời chưa thuộc phạm vi.</td></tr>
+<tr><td>Hai chế độ</td><td>Giữ bố cục gốc hoặc chuẩn hóa toàn đề theo cấu hình. Đều giữ nguyên số liệu và đáp án.</td></tr>
+<tr><td>Đầu ra</td><td>DOCX nhúng đối tượng MathType, PDF từ bản Word đã duyệt hoặc đồng thời cả hai. Luôn giữ tệp nguồn riêng.</td></tr>
+<tr><td>Ngoại tuyến</td><td>Quy tắc, mô hình nhận diện chữ và công thức, bản xem trước và nhật ký đều lưu trên máy. Không gọi API đám mây.</td></tr>
+</table>
+<h2>Quy ước về mẫu</h2>
+<p>Tạm dùng mẫu đã trao đổi cho chế độ chuẩn hóa, với giấy A4, Times New Roman 13 pt, công thức 13 pt, biến nghiêng, số và đơn vị đứng, màu đen. Lưu nhiều cấu hình. Khi nhận được mẫu thực tế, sẽ đối chiếu cỡ chữ, kiểu ký hiệu, khoảng cách và căn dòng.</p>
+<footer><span>Tài liệu thiết kế &nbsp; • &nbsp; Chưa phải kết quả kiểm thử</span><b>01 / 04</b></footer></section>
+<section>
+<header><b>Smart Math &nbsp; / &nbsp; Quy tắc</b><span>Nhận diện và duyệt nội dung</span></header>
+<h1>Những phần nào cần chuyển?</h1>
+<p class="lead">Áp dụng các mục 1–16 trong bảng đã thống nhất. Mỗi biểu thức trọn vẹn là một đối tượng. Mỗi số, biến hoặc nhãn đứng độc lập có khung riêng.</p>
+<h2>Bảng xử lý nội dung</h2>
+<table>
+<tr><th>Nhóm</th><th>Quy tắc và ví dụ</th></tr>
+<tr><td>01–05 · Số và biến</td><td>Nhận số nguyên, thập phân, số âm, biến và phân số. Giữ dấu phẩy trong −3,25 và dấu âm đi cùng số.</td></tr>
+<tr><td>06 · Biểu thức</td><td>Gộp toàn bộ <i>2x² + 3x − 5 = 0</i> vào một đối tượng. Giữ đúng cấu trúc tử, mẫu, căn, chỉ số trên và dưới.</td></tr>
+<tr><td>07–10 · Hình học</td><td>Nhận diện điểm A, tam giác ABC, đoạn AB và ký hiệu góc. Bảo toàn hình vẽ gốc. Nhãn nằm bên trong ảnh hình học cần kiểm tra riêng.</td></tr>
+<tr><td>11–12 · Đại lượng</td><td>Chuyển 15 cm² và 25% thành hai đối tượng riêng trong câu có cả hai đại lượng. Dùng chữ đứng cho đơn vị.</td></tr>
+<tr><td>13–14 · Số đơn</td><td>Chuyển 35 trong “Có 35 học sinh” và 25 trong “A. 25”. Không ghép phần văn bản vào đối tượng.</td></tr>
+<tr><td>15–16 · Cấu trúc đề</td><td>Chuyển số trong “Câu 12” và chữ cái nhãn A, B, C, D. Tạm để chữ “Câu” cùng dấu chấm ở ngoài khung. Giữ kiểu đậm và vị trí đáp án.</td></tr>
+<tr><td>17–21 · Giữ nguyên</td><td>Ưu tiên loại trừ mã đề, năm học, thời gian làm bài, điểm số và số trang trước khi nhận diện số trong văn bản.</td></tr>
+</table>
+<div class="note"><h3>Trường hợp Word đang tự đánh số</h3><p>Nếu cần đổi nhãn tự động thành đối tượng MathType tĩnh, thông báo trước khi áp dụng trên bản sao. Thêm câu mới có thể yêu cầu đánh số lại. Kiểm tra để tránh hiển thị hai nhãn cùng lúc.</p></div>
+<h2>Quy trình duyệt trước khi xuất</h2>
+<ol>
+<li>Hiển thị đoạn gốc hoặc vùng ảnh cạnh công thức dự kiến. Tô dấu chỗ dễ nhầm, chẳng hạn <code>x2</code>, <code>1/2x</code>, chữ O và số 0, dấu âm hoặc độ dài thanh căn.</li>
+<li>Cho phép chọn cách hiểu, nhập cách sửa, giữ nguyên hoặc bỏ qua. Không giải toán, đoán đáp án hay sửa số liệu thay người duyệt.</li>
+<li>Chỉ thay phần đã xác định. Nếu không chuyển được, giữ nội dung nguồn và ghi rõ trang hoặc câu cần kiểm tra. Báo riêng số đã chuyển, giữ nguyên và chưa xử lý.</li>
+</ol>
+<footer><span>Quy tắc chung cho ứng dụng và tab Word</span><b>02 / 04</b></footer></section>
+<section>
+<header><b>Smart Math &nbsp; / &nbsp; Tương thích</b><span>Word và MathType trên Windows</span></header>
+<h1>Đổi phiên bản mà vẫn sửa được đề</h1>
+<p class="lead">Thử riêng hai việc. Máy tạo đề phải nhúng đúng công thức. Máy nhận phải mở, sửa và lưu lại đúng công thức ấy, kể cả khi không cài Smart Math.</p>
+<h2>Phạm vi kiểm chứng dự kiến</h2>
+<table>
+<tr><th>Môi trường</th><th>Quyết định</th></tr>
+<tr><td>MathType 7 Desktop</td><td>Ưu tiên Word desktop 64-bit trên Windows 10/11. Ghi rõ số bản dựng của Word và MathType mỗi lần thử. Bao gồm Word desktop thuộc Microsoft 365.</td></tr>
+<tr><td>Đề cũ 5.x / 6.x</td><td>WIRIS xác nhận khả năng trao đổi tài liệu chứa công thức cũ. Giữ đối tượng còn tốt. Thử mở đề trên 7.x, sửa một bản sao rồi mở lại.</td></tr>
+<tr><td>Máy chạy 6.9x</td><td>Kiểm thử riêng trên máy hoặc máy ảo có bản hợp lệ. Kiểm tra cả hai chiều với 7.x. Không cài chồng 7 lên 6.x. WIRIS đã ngừng hỗ trợ 6.x.</td></tr>
+<tr><td>Chỉ có tiện ích web</td><td>Tiện ích MathType cho Microsoft 365 dùng trình soạn thảo web. Báo thiếu MathType Desktop khi cần xuất đối tượng nhấp đúp mở trên máy.</td></tr>
+<tr><td>Thiếu Word, font hoặc quyền sửa</td><td>Thông báo thành phần thiếu và cho phép lưu kết quả phân tích. Không đánh dấu tệp đã đạt yêu cầu MathType khi chưa xác minh được.</td></tr>
+</table>
+<h2>Kiểm tra trước và sau khi chuyển đổi</h2>
+<ol>
+<li><b>Nhận diện môi trường.</b> Đọc phiên bản Word, kiến trúc Office thực tế, thành phần MathType đã đăng ký, phông chữ và khả năng chèn đối tượng. Thử lại khi có bản cập nhật.</li>
+<li><b>Thử trên tài liệu tạm.</b> Chèn một số, biến, phân số, căn và công thức trong bảng. Lưu, đóng, mở lại và kiểm tra dữ liệu nhúng. Ưu tiên cách chèn do MathType hỗ trợ, tránh phụ thuộc thao tác dán thông thường.</li>
+<li><b>Đối chiếu đầu ra.</b> Kiểm đếm đối tượng theo vị trí, phát hiện ảnh đơn thuần hoặc Equation của Word. Khi kiểm thử phiên bản, nhấp đúp từng loại mẫu, sửa, lưu, mở lại và đối chiếu nội dung đã sửa.</li>
+</ol>
+<div class="note"><p><b>Nguyên tắc ngoại tuyến.</b> Phép thử chuyển đề thực hiện khi đã ngắt mạng, sau khi cài đặt và kích hoạt phần mềm cần thiết. Riêng MathType có thể cần Internet để xác thực giấy phép. Không gửi nội dung đề lên mạng.</p></div>
+<p class="refs">Đối chiếu WIRIS &nbsp;·&nbsp; <a href="https://docs.wiris.com/mathtype-7/mathtype-7-overview">Hỗ trợ 7.x và vòng đời 6.x</a> &nbsp;·&nbsp; <a href="https://docs.wiris.com/installing-mathtype-7-for-windows-and-mac">Cài đặt và bản cũ</a> &nbsp;·&nbsp; <a href="https://docs.wiris.com/en_US/interface-and-usability/mathtype-equations-converted-to-omml-when-pasting">Lỗi dán ở Word 2605</a> &nbsp;·&nbsp; <a href="https://docs.wiris.com/en_US/mathtype-activation-and-licensing/mathtype-7-for-windows-product-key-validation-error">Xác thực</a></p>
+<footer><span>Chỉ công bố tương thích với tổ hợp đã thử thành công</span><b>03 / 04</b></footer></section>
+<section>
+<header><b>Smart Math &nbsp; / &nbsp; Nghiệm thu</b><span>Phiếu dùng cho từng tổ hợp phiên bản</span></header>
+<h1>Các mốc bàn giao và phép thử</h1>
+<p class="lead">Bắt đầu bằng đề tự tạo có đáp án kiểm thử biết trước. Dùng tài liệu thật để đo lại chất lượng nhận diện và bố cục khi có bản chạy thử.</p>
+<h2>Thứ tự triển khai</h2>
+<table class="mini">
+<tr><th>Mốc</th><th>Kết quả cần đạt</th></tr>
+<tr><td>0.1 · Kết nối</td><td>Thử tạo đối tượng hàng loạt, kiểm tra nội dung sau khi sửa và lưu trên Word thật. Đo thời gian, độ ổn định và kích thước tệp.</td></tr>
+<tr><td>1.0 · Word</td><td>Ứng dụng, tab Word, quy tắc nhận diện, duyệt lỗi, hai chế độ bố cục, xuất DOCX và PDF. Xử lý DOC trên bản sao.</td></tr>
+<tr><td>1.5 · PDF chữ</td><td>Dựng lại câu, đáp án, bảng và hình. Kiểm tra thứ tự đọc, ngắt trang và vị trí công thức.</td></tr>
+<tr><td>2.0 · Nhận diện ảnh</td><td>OCR tiếng Việt và công thức tại máy cho ảnh trong Word, PDF scan và trang hỗn hợp. Kiểm thử ngoại tuyến, đóng gói và hướng dẫn cài đặt.</td></tr>
+</table>
+<h2>Phiếu kiểm thử trên máy</h2>
+<p class="muted">Máy tạo đề ____________________ &nbsp; Máy nhận ____________________ &nbsp; Ngày ___________</p>
+<p class="muted">Word / số bản dựng _____________________ &nbsp; MathType _____________________ &nbsp; Bit ______</p>
+<table class="check">
+<tr><th>Đạt</th><th>Tình huống</th><th>Điều kiện đánh dấu</th></tr>
+<tr><td><input type="checkbox" aria-label="Câu mẫu"></td><td>01 · Câu mẫu trang 1</td><td>Đủ 12 đối tượng. Mỗi nhãn và giá trị độc lập. Biểu thức dài nằm cùng một khung.</td></tr>
+<tr><td><input type="checkbox" aria-label="Mở và sửa"></td><td>02 · Nhấp đúp và sửa</td><td>Sửa số 2 trong x = 2 thành 4. Lưu, đóng, mở lại thấy x = 4. Những khung khác không thay đổi.</td></tr>
+<tr><td><input type="checkbox" aria-label="Đổi máy"></td><td>03 · Đổi máy, đổi bản</td><td>Thử cả hai chiều giữa hai máy có Word và MathType. Kiểm tra phân số, căn, chỉ số, bảng và chữ Việt.</td></tr>
+<tr><td><input type="checkbox" aria-label="Đề trộn"></td><td>04 · Đề trộn nhiều kiểu</td><td>Giữ MathType cũ. Không chuyển lặp khi chạy lần hai. Bảo toàn các mục 17–21 và cảnh báo nhãn tự động.</td></tr>
+<tr><td><input type="checkbox" aria-label="PDF"></td><td>05 · PDF chữ và scan</td><td>Đúng thứ tự câu, không mất hình hoặc bảng. Duyệt ký hiệu mơ hồ. PDF xuất không cắt phân số hay căn.</td></tr>
+<tr><td><input type="checkbox" aria-label="Lỗi"></td><td>06 · Lỗi và gián đoạn</td><td>Thiếu MathType, lỗi chèn hay hủy giữa chừng đều giữ bản gốc và báo rõ phần chưa chuyển.</td></tr>
+<tr><td><input type="checkbox" aria-label="Mất mạng"></td><td>07 · Ngắt Internet</td><td>Mở ứng dụng, nhận diện, duyệt và xuất trên máy đã chuẩn bị đủ phần mềm, mô hình và giấy phép.</td></tr>
+</table>
+<p class="refs">Ghi chú &nbsp; ___________________________________________________________________________________</p>
+<footer><span>Đánh dấu để in phiếu hoặc lưu PDF từ trình duyệt</span><b>04 / 04</b></footer></section></main></html>

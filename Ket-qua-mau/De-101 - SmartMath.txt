@@ -1,0 +1,39 @@
+﻿SMART MATH  |  De-101.docx
+Tạo mới 33 đối tượng OLE. Giữ 0 đối tượng có sẵn.
+Đã kiểm tra cấu trúc. Cần thử nhấp đúp với MathType Desktop.
+
+001. Đã chuyển   Số câu   12   12
+002. Đã chuyển   Biểu thức   y = x^2 - 3x + 2   y = x^{2} - 3x + 2
+003. Đã chuyển   Ký hiệu   y   y
+004. Đã chuyển   Biểu thức   x = 2   x = 2
+005. Đã chuyển   Nhãn   A   \mathrm{A}
+006. Đã chuyển   Số   0   0
+007. Đã chuyển   Nhãn   B   \mathrm{B}
+008. Đã chuyển   Số   1   1
+009. Đã chuyển   Nhãn   C   \mathrm{C}
+010. Đã chuyển   Số   2   2
+011. Đã chuyển   Nhãn   D   \mathrm{D}
+012. Đã chuyển   Số   3   3
+013. Đã chuyển   Số câu   13   13
+014. Đã chuyển   Số   35   35
+015. Đã chuyển   Biểu thức   20%   20\%
+016. Đã chuyển   Số câu   14   14
+017. Đã chuyển   Ký hiệu   ABC   ABC
+018. Đã chuyển   Ký hiệu   A   A
+019. Đã chuyển   Biểu thức   AB = 3 cm   AB = 3\,\mathrm{cm}
+020. Đã chuyển   Biểu thức   AC = 4 cm   AC = 4\,\mathrm{cm}
+021. Đã chuyển   Ký hiệu   BC   BC
+022. Đã chuyển   Ký hiệu   ABC   ABC
+023. Đã chuyển   Số câu   15   15
+024. Đã chuyển   Biểu thức   15 cm²   15\,\mathrm{cm}^{2}
+025. Đã chuyển   Số   −3,25   -3{,}25
+026. Đã chuyển   Số câu   16   16
+027. Đã chuyển   Biểu thức   \frac{x+1}{x-2}   \frac{x+1}{x-2}
+028. Đã chuyển   Biểu thức   x = 3   x = 3
+029. Đã chuyển   Số câu   17   17
+030. Đã chuyển   Equation   \frac{3}{5}   \frac{3}{5}
+031. Đã chuyển   Số câu   18   18
+032. Đã chuyển   Ảnh   Ảnh trong Word   \sqrt{x+1}
+033. Đã chuyển   Số câu   19   19
+034. Giữ nguyên   Biểu thức   1/2x   \frac{1}{2}x
+035. Giữ nguyên   Biểu thức   x2   x2

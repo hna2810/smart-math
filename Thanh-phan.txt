@@ -1,0 +1,29 @@
+Smart Math 0.9 • Bản thử cá nhân cho Windows x64
+
+Phần mềm không kèm Microsoft Word, MathType hay giấy phép WIRIS. Định dạng OLE được tạo cục bộ.
+Tham khảo MTEF 5 https://rtf2latex2e.sourceforge.net/MTEF5.html
+MathType Desktop https://docs.wiris.com/mathtype-7/mathtype-7-overview
+Tab Word https://learn.microsoft.com/en-us/office/vba/api/office.iribbonextensibility
+
+Bản này phục vụ thử nghiệm cá nhân. Cần đối chiếu điều kiện phân phối phần mềm, mô hình và giấy phép các thành phần trước khi phát hành thương mại.
+
+Python nhúng từ python.org. Giấy phép nằm trong app/runtime/LICENSE.txt.
+Các gói Python, gồm PySide6, Shiboken6, python-docx, olefile, latex2mathml, Matplotlib, Pillow,
+ONNX Runtime, NumPy, pywin32, pypdfium2 và lxml trong app/runtime/Lib/site-packages.
+Danh mục phiên bản trong dev/requirements.txt. Giấy phép kèm theo các thư mục dist-info.
+Qt for Python https://www.qt.io/qt-for-python
+Qt 6.8.3 https://download.qt.io/archive/qt/6.8/6.8.3/
+LibreOffice 26.2.7 https://www.libreoffice.org/download/
+Giấy phép trong app/office/LICENSE.html, license.txt, NOTICE. Mã nguồn tại https://www.libreoffice.org/download/download-libreoffice/?type=src
+Tesseract 5 và Leptonica từ NuGet Tesseract 5.2.0, tệp nhị phân x64.
+https://www.nuget.org/packages/Tesseract/5.2.0
+https://github.com/tesseract-ocr/tesseract
+https://github.com/DanBloomberg/leptonica
+https://github.com/tesseract-ocr/tessdata_fast
+Mô hình công thức Pix2Text MFR 1.5 và mô tả giấy phép tại app/ocr/README.md
+https://huggingface.co/breezedeus/pix2text-mfr-1.5
+
+Thử nghiệm
+Kết quả De-101 đã duyệt ảnh căn, giữ nguyên 1/2x và x2. Bản De-101-chu đã sửa vùng căn.
+Bản De-101-scan minh họa xuất sau khi thay phần OCR bằng bản chữ sạch cùng đề ở bước duyệt.
+Bản này không dùng để đánh giá tỷ lệ chính xác của nhận diện scan.
